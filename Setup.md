@@ -1,8 +1,8 @@
-# Welcome to the girish1993.github.io wiki!
+# Welcome to the Network-Data-Visualiser-using-D3js wiki!
 
 ***
 
-## Network-Data-Visualiser-using-D3.js
+## Setting up Local Environment
 
 
 

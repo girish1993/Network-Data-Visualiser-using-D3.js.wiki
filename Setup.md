@@ -1,5 +1,8 @@
-Welcome to the girish1993.github.io wiki!
-# Network-Data-Visualiser-using-D3.js
+# Welcome to the girish1993.github.io wiki!
+
+***
+
+## Network-Data-Visualiser-using-D3.js
 
 
 
@@ -26,14 +29,3 @@ Follow the steps to run this Web application:
     3. the navigated page will have 2 buttons - "Draw- the network model" and "Back"
     4. On click of the Draw button, the network model with nodes and edges will appear.
     5. Hovering over the nodes will instantiate a tooltip that will have information regarding site name, total trading amount, number of links.
-
-The application on startup looks like this.
-![Open up Image](https://github.com/girish1993/girish1993.github.io/blob/master/doc_images/1.png)
-
-Click the "Get started" button to be navigated to the <b>Network Visualization Page</b>
-![Network Page](https://github.com/girish1993/girish1993.github.io/blob/master/doc_images/2.png)
-
-The network shown is a collection of nodes and edges where each node is a trading site and the edges represent the amount of trade between the trading centers. 
-
-Hover over the nodes for additional information.
-![Hover Information](https://github.com/girish1993/girish1993.github.io/blob/master/doc_images/4.png)
